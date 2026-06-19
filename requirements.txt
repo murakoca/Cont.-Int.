@@ -1,0 +1,20 @@
+# Core GUI framework
+PyQt5>=5.15
+
+# Used by the MONITOR stage for real CPU / memory / disk metrics
+psutil>=5.9
+
+# --- Optional, only needed if you want real (not simulated) results ---
+# These are NOT hard requirements of the app itself — the app detects
+# whether each tool is installed and skips/explains gracefully if not.
+# Install whichever match the kind of project you'll be running through
+# the pipeline in REAL mode:
+
+# pytest                # TEST stage (Python projects)
+# pytest-cov             # TEST stage coverage report (optional)
+# flake8                 # QUALITY stage linting (Python)
+# pylint                 # QUALITY stage linting (Python)
+# build                  # PACKAGE stage (python -m build / wheel+sdist)
+# Docker Engine          # PACKAGE / DEPLOY stages (docker build / run / compose)
+# kubectl                # DEPLOY stage (Kubernetes target)
+# sonar-scanner CLI       # QUALITY stage (if using a SonarQube server)
